@@ -1,0 +1,891 @@
+[
+  {
+    "RoomId": 1,
+    "IsDorm": true,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 4,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": false,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "DormRoom",
+    "Description": "Your private room",
+    "ImageName": "lob2a1gpoxeyo68lz97c7hacj.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 2,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-06-23T14:35:18.868772",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 2,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 1,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "Orientation",
+    "Description": "An introductory tour of Rec Room!",
+    "ImageName": "4w0178z2j8fadgpr1gkph0hw0.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "Beta": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 3,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 12,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "RecCenter",
+    "Description": "A social hub to meet and mingle with friends new and old.",
+    "ImageName": "78aup6c44dgf8whv7ifibzzgi.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      },
+      {
+        "AccountId": 2,
+        "Role": 30,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "hangout",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 4,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 20,
+    "CloningAllowed": true,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "MakerRoom",
+    "Description": "This room is a blank canvas. Make it into whatever you like!",
+    "ImageName": "v2l3r6eu1p5o4hwdk50t5rxt6.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 2,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "base",
+        "Type": 0
+      },
+      {
+        "Tag": "hidden",
+        "Type": 0
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 5,
+    "IsDorm": true,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 4,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": false,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "DormRoom",
+    "Description": "Your private room",
+    "ImageName": "lob2a1gpoxeyo68lz97c7hacj.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 2,
+    "State": 0,
+    "Accessibility": 2,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-06-26T08:13:27.419427",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 2,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 6,
+    "IsDorm": true,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 4,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": false,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "DormRoom",
+    "Description": "Your private room",
+    "ImageName": "lob2a1gpoxeyo68lz97c7hacj.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 3,
+    "State": 0,
+    "Accessibility": 2,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-06-27T01:09:55.732760",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 3,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 7,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 12,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "Lounge",
+    "Description": "A low-key lounge to chill with your friends. Great for private parties!",
+    "ImageName": "3nyfu8wq1aj1amvi8t8gh1ydx.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "hangout",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 8,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 16,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "RecRoyaleSolos",
+    "Description": "Battle it out on Frontier Island. Last person standing wins!",
+    "ImageName": "8ners1eg89dy974ixbim40sky.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      },
+      {
+        "AccountId": 2,
+        "Role": 30,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "recroyale",
+        "Type": 1
+      },
+      {
+        "Tag": "pvp",
+        "Type": 0
+      },
+      {
+        "Tag": "battleroyale",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 9,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 18,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "RecRoyaleSquads",
+    "Description": "Squads of three battle it out on Frontier Island. Last squad standing wins!",
+    "ImageName": "8ners1eg89dy974ixbim40sky.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "recroyale",
+        "Type": 1
+      },
+      {
+        "Tag": "pvp",
+        "Type": 0
+      },
+      {
+        "Tag": "battleroyale",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 10,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 8,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "LaserTag",
+    "Description": "Teams battle each other and waves of robots.",
+    "ImageName": "4xy3n0voagf6t9bbfnxft1txt.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "lasertag",
+        "Type": 1
+      },
+      {
+        "Tag": "pvp",
+        "Type": 0
+      },
+      {
+        "Tag": "4v4",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 11,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 8,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "Soccer",
+    "Description": "Teams of three run around slamming themselves into an over-sized soccer ball. Goal!",
+    "ImageName": "4xy3n0voagf6t9bbfnxft1txt.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": true,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "soccer",
+        "Type": 1
+      },
+      {
+        "Tag": "3v3",
+        "Type": 0
+      },
+      {
+        "Tag": "sports",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 12,
+    "IsDorm": true,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 4,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": false,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "DormRoom",
+    "Description": "Your private room",
+    "ImageName": "lob2a1gpoxeyo68lz97c7hacj.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 4,
+    "State": 0,
+    "Accessibility": 2,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-06-27T07:32:24.102998",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 4,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 13,
+    "IsDorm": true,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 4,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": false,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "DormRoom",
+    "Description": "Your private room",
+    "ImageName": "lob2a1gpoxeyo68lz97c7hacj.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 5,
+    "State": 0,
+    "Accessibility": 2,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-06-27T16:16:39.089048",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 5,
+        "Role": 255,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  },
+  {
+    "RoomId": 14,
+    "IsDorm": false,
+    "MaxPlayerCalculationMode": 1,
+    "MaxPlayers": 16,
+    "CloningAllowed": false,
+    "DisableMicAutoMute": false,
+    "DisableRoomComments": true,
+    "EncryptVoiceChat": false,
+    "ToxmodEnabled": false,
+    "LoadScreenLocked": false,
+    "PersistenceVersion": 2,
+    "AutoLocalizeRoom": false,
+    "IsDeveloperOwned": true,
+    "RankedEntityId": null,
+    "Name": "RecRoyaleUGC",
+    "Description": "Battle it out on Frontier Island. Last person standing wins!",
+    "ImageName": "8ners1eg89dy974ixbim40sky.png",
+    "WarningMask": 0,
+    "CustomWarning": "",
+    "CreatorAccountId": 1,
+    "State": 0,
+    "Accessibility": 1,
+    "SupportsLevelVoting": false,
+    "IsRRO": false,
+    "SupportsScreens": true,
+    "SupportsWalkVR": true,
+    "SupportsTeleportVR": true,
+    "SupportsVRLow": true,
+    "SupportsQuest2": true,
+    "SupportsMobile": true,
+    "SupportsJuniors": true,
+    "MinLevel": 0,
+    "CreatedAt": "2024-02-24T19:11:11.2029552",
+    "Stats": {
+      "CheerCount": 0,
+      "FavoriteCount": 0,
+      "VisitorCount": 0,
+      "VisitCount": 0
+    },
+    "RankingContext": null,
+    "Roles": [
+      {
+        "AccountId": 1,
+        "Role": 255,
+        "InvitedRole": 0
+      },
+      {
+        "AccountId": 2,
+        "Role": 30,
+        "InvitedRole": 0
+      }
+    ],
+    "DataBlob": null,
+    "Tags": [
+      {
+        "Tag": "recroyale",
+        "Type": 1
+      },
+      {
+        "Tag": "pvp",
+        "Type": 0
+      },
+      {
+        "Tag": "battleroyale",
+        "Type": 0
+      },
+      {
+        "Tag": "rro",
+        "Type": 3
+      }
+    ],
+    "PromoImages": [],
+    "PromoExternalContent": [],
+    "LoadScreens": []
+  }
+]

@@ -1,0 +1,10 @@
+[
+    {
+        "playerId": 1,
+        "Ip": "0.0.0.0",
+        "ReportCategory":1,
+        "Duration":999,
+        "GameSessionId":0,
+        "Message":"Your account dose not exsit"
+    }
+]

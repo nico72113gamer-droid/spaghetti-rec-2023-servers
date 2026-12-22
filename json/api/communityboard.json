@@ -1,0 +1,91 @@
+{
+    "FeaturedPlayer": {
+        "Id": 2,
+        "TitleOverride": null,
+        "UrlOverride": null
+    },
+    "FeaturedRoomGroup": {
+        "FeaturedRoomGroupId": 1,
+        "Name": "Featured Rooms",
+        "StartAt": "2023-05-02T07:00:00Z",
+        "EndAt": "2023-05-09T07:00:00Z",
+        "Rooms": []
+    },
+    "CurrentAnnouncement": {
+        "Message": "     AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+        "MoreInfoUrl": "https://www.youtube.com/watch?v=x3h7xz558EY&pp=ygUIc3RhcmdhdGU%3D"
+    },
+    "InstagramImages": [
+        {
+            "ImageName": "Pride_icon.png",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/a12b353ff3df400c9a07b4f5297c9186",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/b46e8b865b3644d087ad9a51984e7944",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/cb80e23f82294989b9fe3401c996e537",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/520199aaed664cf5960ceec7d876b2bd",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/4fdaccb7b2284687bfb7e476b9e0eeab",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/e8b16685c02a42d6a08dfb083a942b4f",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/027c4ad53f314c2a91778194817c61ee",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/d3fb5dce8df14d01a8997e48596e4ed2",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/18267a67bf414d16b2a4e8706e5694fa",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/11c3b71e69ea4052b62684bc4b38b52b",
+            "ImageUrl": null
+        },
+        {
+            "ImageName": "n/35417d675e1e4cfeb642614bef7265ac",
+            "ImageUrl": null
+        }
+    ],
+    "Videos": [
+        {
+            "BlobName": "tf2.mov",
+            "Title": "TF2",
+            "Description": null,
+            "ThumbnailBlobName": "player/1/s3qh6x63wbec8m1ekn26g5q9a.png",
+            "SourceUrl": ""
+        },
+        {
+            "BlobName": "STARGATE (1994) _ Activating The Portal _ MGM.mp4",
+            "Title": "Stargate",
+            "Description": null,
+            "ThumbnailBlobName": "WQ78aup6c44dgf8whv7ifibzzgi.png",
+            "SourceUrl": "https://www.youtube.com/watch?v=x3h7xz558EY&pp=ygUIc3RhcmdhdGU%3D"
+        },
+        {
+            "BlobName": "500 Chunks A Minecraft Parody of 500 Miles.mp4",
+            "Title": "wood",
+            "Description": null,
+            "ThumbnailBlobName": "WQ78aup6c44dgf8whv7ifibzzgi.png",
+            "SourceUrl": "https://youtu.be/pz6mQHleihw?list=RDpz6mQHleihw"
+        }
+    ]
+  }

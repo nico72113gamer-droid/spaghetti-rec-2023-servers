@@ -1,0 +1,117 @@
+[
+  {
+    "platformId": 0,
+    "deviceId": "test",
+    "accountId": 1,
+    "username": "Coach",
+    "displayName": "Coach",
+    "Level": 99,
+    "XP": 0,
+    "bannerImage": null,
+    "personalPronouns": 0,
+    "identityFlags": 0,
+    "createdAt": "2024-02-24T19:11:11.2029552",
+    "isDeveloper": true,
+    "password": null,
+    "isJunior": false,
+    "bio": "",
+    "platforms": 1,
+    "profileImage": "DefaultProfileImage",
+    "lastLoginTime": "2024-02-24T19:11:11.2029552",
+    "Rep": {
+      "IsCheerful": true,
+      "Noteriety": 0.0,
+      "SelectedCheer": 0,
+      "CheerCredit": 0,
+      "CheerGeneral": 0,
+      "CheerHelpful": 0,
+      "CheerCreative": 0,
+      "CheerGreatHost": 0,
+      "CheerSportsman": 0
+    },
+    "Authorization": "k83y84e840v5vocysq3x8q1mkocy1bj7bcb4lvxgzzbhv42e0pqs2fn6m8l6lft56syy3vlc0u60iqbbavcp5n8iwnt04tm17rsc20z5ov45n8ihjbh1hruam19uueyhuin3zwmlf9h55n0q5vu7qg08z775ih0g1q941o5xkl1yd6n5mxqh2p3l85ibk2gca7yn76fr",
+    "avatarData": {
+      "OutfitSelections": "21599b51-c50f-43d8-ac5f-62c30cd02ca5,,,,0;31bb82db-cd30-4988-a8bf-3ce55a12a4c9,,,,0;b6rLwzD4NkKV7xKn9ZYVkA,TEgugZRs80iJbhL87RdYwg,oHKhT-GTx0iFWrrlz9s6Tw,,1",
+      "FaceFeatures": "{\"ver\":5,\"eyeId\":\"7szdCr_Q00-c50QJ1rLvxg\",\"eyePos\":{\"x\":0.003236842341721058,\"y\":0.006024859845638275},\"eyeScl\":-0.0020316801965236665,\"mouthId\":\"pc1z8k98X0ae0Nab-IKhfA\",\"mouthPos\":{\"x\":0.019394949078559877,\"y\":0.018625065684318544},\"mouthScl\":-0.0012852326035499573,\"hairPrimaryColorId\":\"befcc00a-a2e6-48e4-864c-593d57bbbb5b\",\"hairSecondaryColorId\":\"f9a50d3d-a6e0-42a4-a4e3-42dc89f84a2e\",\"hairPatternId\":\"OigHQzfNaUao_EhQTNQbfg\",\"beardColorId\":\"f9a50d3d-a6e0-42a4-a4e3-42dc89f84a2e\",\"beardSecondaryColorId\":\"befcc00a-a2e6-48e4-864c-593d57bbbb5b\",\"faceShapeId\":\"yR4oYZr_AUSynXCgwS2lGw\",\"bodyShapeId\":\"RExJfB99XEqN4K2-x5QOBQ\",\"useHatAnchorParams\":true,\"hideEars\":true,\"hatAnchorParams\":{\"NormalizedPosition\":{\"x\":0.5,\"y\":0.5888189077377319},\"HemisphereOffsets\":{\"x\":0.007150773890316486,\"y\":0.0,\"z\":-0.0015775013016536832},\"HemisphereRotations\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "SkinColor": "Xac-W_R330KfOz-pQla9qg",
+      "HairColor": "3Q8U6E5pV0uzK141ut2WBg"
+    }
+  },
+  {
+    "platformId": 76561199164213831,
+    "deviceId": "",
+    "accountId": 2,
+    "username": "Zenex",
+    "displayName": "Zenex",
+    "Level": 99,
+    "XP": 0,
+    "bannerImage": null,
+    "personalPronouns": 0,
+    "identityFlags": 0,
+    "createdAt": "2024-07-02T16:51:02.719495",
+    "isDeveloper": true,
+    "password": "350aad7ec8c565df5c3fa2d066354f2575a87ca898b82f81f2e641a86c424039",
+    "isJunior": false,
+    "bio": null,
+    "platforms": 1,
+    "profileImage": "player\\2\\bjxm64h8r9nh63rmrmz7lrs60.png",
+    "lastLoginTime": "2024-07-02T16:51:02.719495",
+    "Rep": {
+      "IsCheerful": true,
+      "Noteriety": 0.0,
+      "SelectedCheer": 0,
+      "CheerCredit": 1,
+      "CheerGeneral": 1,
+      "CheerHelpful": 1,
+      "CheerCreative": 1,
+      "CheerGreatHost": 1,
+      "CheerSportsman": 1
+    },
+    "Authorization": "nrzonpigbzvtmpmsgcj3q013080fpru724rwdwm4szp8k17vgs4x7d8w44j2nhi6449uy203v3d5cc41ux2bv83thco1nw1aoxd86bc32knj8cap94t6bw2dagddvfo9wtjqyjdhv2ci14nfv6kmespdia46a4qoflsozcwjeh8vfwpaug2pp5lv8bttdfj45nobybyudtmswkvgbc1myze4y268u7qgs1hhibad938dt9d1ce0h5zx4nm6oaqx9w2ekvam0dpl5etbsfav0hppnf533g8od6iq9jpsgsuhqugxvc1agead3y6ou4dpsz0rqc30ww0xwo34hytpdlpzfkwp4wk4w3j4zloklhswqiez0vigf8qqyq1jyb07sv181kjelud37fbc6z1ny7xmnq77udxl7k1ggs2p8jnvbxujabgucccl6ghe5neo2asvjxkhvimeawry0bkr3nxricpuwxr9ivvc6m6bcl0yvsmkp073vn1gvfw7drubxgfhv9li4catxmyyxxfrfcb0d1s3nn1avmwn89jika71hq892b8g0hsufj8k70s5g2482knoxxcs37k3kw95700p8bm3gy0muftgsue8hn3kb49n06vyvh519fcciswxe75jsmke71ircc1w6ou227c7tp516rqp1sbuyxaxjdjn0uxd76neieqhds3mzui0ocnv5bzxtipwylfe7sv3sumzwgsr1hzurjejdtzgdmgcb7d5tkhxxlx7gdaknzfvew0ap2x6bttr52kq0lk0c1smev1nef9ua",
+    "avatarData": {
+      "OutfitSelections": "21599b51-c50f-43d8-ac5f-62c30cd02ca5,,,,0;ecc1dbe6-ca06-4564-b2a6-30956194d1e9,,,,2;ecc1dbe6-ca06-4564-b2a6-30956194d1e9,,,,3;31bb82db-cd30-4988-a8bf-3ce55a12a4c9,,,,0;b6rLwzD4NkKV7xKn9ZYVkA,TEgugZRs80iJbhL87RdYwg,oHKhT-GTx0iFWrrlz9s6Tw,,1",
+      "FaceFeatures": "{\"ver\":5,\"eyeId\":\"7szdCr_Q00-c50QJ1rLvxg\",\"eyePos\":{\"x\":0.003236842341721058,\"y\":0.006024859845638275},\"eyeScl\":-0.0020316801965236665,\"mouthId\":\"pc1z8k98X0ae0Nab-IKhfA\",\"mouthPos\":{\"x\":0.019394949078559877,\"y\":0.018625065684318544},\"mouthScl\":-0.0012852326035499573,\"hairPrimaryColorId\":\"befcc00a-a2e6-48e4-864c-593d57bbbb5b\",\"hairSecondaryColorId\":\"f9a50d3d-a6e0-42a4-a4e3-42dc89f84a2e\",\"hairPatternId\":\"OigHQzfNaUao_EhQTNQbfg\",\"beardColorId\":\"f9a50d3d-a6e0-42a4-a4e3-42dc89f84a2e\",\"beardSecondaryColorId\":\"befcc00a-a2e6-48e4-864c-593d57bbbb5b\",\"beardPatternId\":\"\",\"faceShapeId\":\"yR4oYZr_AUSynXCgwS2lGw\",\"bodyShapeId\":\"RExJfB99XEqN4K2-x5QOBQ\",\"useHatAnchorParams\":true,\"hideEars\":true,\"hatAnchorParams\":{\"NormalizedPosition\":{\"x\":0.5,\"y\":0.5},\"HemisphereOffsets\":{\"x\":0.0,\"y\":0.0,\"z\":0.0},\"HemisphereRotations\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "SkinColor": "Xac-W_R330KfOz-pQla9qg",
+      "HairColor": "3Q8U6E5pV0uzK141ut2WBg"
+    }
+  },
+  {
+    "platformId": 76561199157823733,
+    "deviceId": "",
+    "accountId": 3,
+    "username": "Dragon",
+    "displayName": "Dragon",
+    "Level": 50,
+    "XP": 0,
+    "bannerImage": null,
+    "personalPronouns": 0,
+    "identityFlags": 0,
+    "createdAt": "2024-07-03T02:54:22.864021",
+    "isDeveloper": false,
+    "password": "23fc8b4fbfbf54bac2b2a659878c7e6447009ef0f18fb2d715bf1cb89c64b55a",
+    "isJunior": false,
+    "bio": null,
+    "platforms": 1,
+    "profileImage": "player\\3\\0buwqlcgu9j68pwzju72gds49.png",
+    "lastLoginTime": "2024-07-03T02:54:22.864021",
+    "Rep": {
+      "IsCheerful": true,
+      "Noteriety": 0.0,
+      "SelectedCheer": 0,
+      "CheerCredit": 0,
+      "CheerGeneral": 0,
+      "CheerHelpful": 0,
+      "CheerCreative": 0,
+      "CheerGreatHost": 0,
+      "CheerSportsman": 0
+    },
+    "Authorization": "093boh4bfybads5f74fncduzvpta6golj18cfsrdcq0pvnm3t1uyyozdke23ij05j4lr01g92u8dllsabt7ct20adtb9kbtr1tb72kdj5m34roz7sj9ctrr2eamm86de04gxuexlnoy3zbcv25zbr00ocdfmhax5uxu818tf88y812byyp7a99rlpegljr54k9r589nc09zxhnulhofg7vaucahdib72dgi9vala9csrw8xboebq0df39gxbd5gco0npa6j61dprzw3u3q1mdtymhhghs1itw1x9wrpnnljn0fnrhjblmxoo4rpvlw2wocst3bfpkhjtnhlphratqbwwza5kbh09k81xjqmq135ym2hr4xv5o5ejbrll4kb6fjh7qjntc204cjn2lokxwxzdo08vp1x1o3jkcwwptdoouqvffds8pa8wbb5znhsaahkvgsknfwooxvnn1qeu1eeuqjrjsf9bjq332bp3hhbg52gj6tvrmoqnh02290obzq691yad18nyvz2933227o8bag8t6yczrc4i5g30cm501ltn6pzjm4sfqyp4v83b13ecm4d5mysyhltx7a9rgvrj3ihq0flntrv6b708cn5fvzmswxekz7bxosa4dt6em0blxb0obaetei204nn84urft8fx7em0o5e1ae4cnzbhfnczcshgv4qv65u0v7jwp4b5630vfdhd6wz7sc48fval25roijsytptad1w2zm0zj44utbak4qqdwioemtxveccw1fes5ticigvmmerog8e0jtnpph99",
+    "avatarData": {
+      "OutfitSelections": "45eaab67-19c2-4601-8f80-3565a4dceba4,,,,0;b3b59410-d3df-464b-a75b-500a9e5ea154,El0s9F6cfkywcKOkqwbJtQ,_o3mI1mjE02vekPVyJg8Aw,,1;48fdfbc6-fca4-424c-aa57-3fcea41e23dc,gsHBUqA1gE2XNTPA3VvBLQ,FwjsTo0nb0uNU6l8XvllNA,,1;12ec292f-0ccd-4c8a-a49c-3598f827659d,,,,1;31bb82db-cd30-4988-a8bf-3ce55a12a4c9,,,,0;88b6ddeb-a455-460d-91d9-a4569ef6903c,,,,0;71921831-ba6f-408b-a00e-2fd97663636f,1b1d08f2-12ca-43dd-a44f-ea2820b919b4,0b2395e1-ebcc-47e9-aaf1-faf9e9cec4cd,,2;71921831-ba6f-408b-a00e-2fd97663636f,1b1d08f2-12ca-43dd-a44f-ea2820b919b4,0b2395e1-ebcc-47e9-aaf1-faf9e9cec4cd,,3",
+      "FaceFeatures": "{\"ver\":5,\"eyeId\":\"A2RvwQ_3G0Gf6wrIuB8rjg\",\"eyePos\":{\"x\":0.00198162323795259,\"y\":-0.019916489720344545},\"eyeScl\":0.008428597822785378,\"mouthId\":\"8I8NMh0FoUa4pcl41wQjmA\",\"mouthPos\":{\"x\":0.040315475314855579,\"y\":0.050424229353666309},\"mouthScl\":0.03260597214102745,\"hairPrimaryColorId\":\"befcc00a-a2e6-48e4-864c-593d57bbbb5b\",\"hairSecondaryColorId\":\"f9a50d3d-a6e0-42a4-a4e3-42dc89f84a2e\",\"hairPatternId\":\"OigHQzfNaUao_EhQTNQbfg\",\"beardColorId\":\"f9a50d3d-a6e0-42a4-a4e3-42dc89f84a2e\",\"beardSecondaryColorId\":\"befcc00a-a2e6-48e4-864c-593d57bbbb5b\",\"beardPatternId\":\"\",\"faceShapeId\":\"rtP-jvZQzUK9Vrder-RWuw\",\"bodyShapeId\":\"RExJfB99XEqN4K2-x5QOBQ\",\"useHatAnchorParams\":true,\"hideEars\":false,\"hatAnchorParams\":{\"NormalizedPosition\":{\"x\":0.5,\"y\":0.5},\"HemisphereOffsets\":{\"x\":0.0,\"y\":0.0,\"z\":0.0},\"HemisphereRotations\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "SkinColor": "cl2EzJ4v6kW3g4Oo9ZQ3hA",
+      "HairColor": "3Q8U6E5pV0uzK141ut2WBg"
+    }
+  }
+  
+]
