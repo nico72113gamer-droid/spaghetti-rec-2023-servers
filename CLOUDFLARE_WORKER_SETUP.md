@@ -12,6 +12,7 @@ This is a migration foundation for the core connection path, not a claim that ev
 2. Copy its database ID into `wrangler.jsonc`, replacing `REPLACE_WITH_YOUR_D1_DATABASE_ID`.
 3. Install Node.js and uv, then install Wrangler/Python Worker tooling:
    ```sh
+   npm install
    uv sync
    ```
 4. Apply the schema:
