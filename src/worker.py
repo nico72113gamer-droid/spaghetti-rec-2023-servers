@@ -108,6 +108,41 @@ def cors(response):
     return response
 
 
+
+API_ROUTES = [
+    {"method": "GET", "path": "/", "description": "Project website and API dashboard"},
+    {"method": "GET", "path": "/health", "description": "Service health check"},
+    {"method": "GET", "path": "/api", "description": "Built-in API overview"},
+    {"method": "GET", "path": "/api/routes", "description": "Machine-readable route list"},
+    {"method": "GET", "path": "/api/versioncheck/v4", "description": "Client version check"},
+    {"method": "GET", "path": "/api/config/v2", "description": "Game configuration"},
+    {"method": "GET", "path": "/api/gameconfigs/v1/all", "description": "Game config collection"},
+    {"method": "POST", "path": "/accounts/account/create", "description": "Create an account"},
+    {"method": "POST", "path": "/auth/connect/token", "description": "Issue a login token"},
+    {"method": "GET", "path": "/auth/cachedlogin/forplatformid/<platform>/<platformId>", "description": "Find cached login by platform ID"},
+    {"method": "GET", "path": "/accounts/account/me", "description": "Get the authenticated account"},
+    {"method": "GET", "path": "/accounts/account/<id>", "description": "Get a public account profile"},
+    {"method": "GET", "path": "/api/avatar/v2", "description": "Get avatar data"},
+    {"method": "GET", "path": "/api/avatar/v4/items", "description": "Get unlocked avatar items"},
+    {"method": "GET", "path": "/api/equipment/v2/getUnlocked", "description": "Get unlocked equipment"},
+    {"method": "POST", "path": "/match/player/heartbeat", "description": "Update player heartbeat"},
+    {"method": "GET", "path": "/match/config", "description": "Photon and matchmaking diagnostics"}
+]
+
+@app.route("/api", methods=["GET"])
+def api_overview():
+    return jsonify({
+        "name": "Spaghetti Rec 2023 API",
+        "version": "1.0.0",
+        "baseUrl": request.host_url.rstrip("/"),
+        "documentation": "/api/routes",
+        "routes": API_ROUTES
+    })
+
+@app.route("/api/routes", methods=["GET"])
+def api_routes():
+    return jsonify({"count": len(API_ROUTES), "routes": API_ROUTES})
+
 @app.route("/", methods=["GET"])
 def index():
     asset = run_sync(env().ASSETS.fetch("https://assets.local/index.html"))
