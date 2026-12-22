@@ -145,8 +145,27 @@ def api_routes():
 
 @app.route("/", methods=["GET"])
 def index():
-    asset = run_sync(env().ASSETS.fetch("https://assets.local/index.html"))
-    return Response(run_sync(asset.text()), mimetype="text/html")
+    # Preserve the service-discovery document returned by the legacy server.
+    base = request.host_url.rstrip("/")
+    services = {
+        "Accounts": f"{base}/accounts/", "API": base, "Auth": f"{base}/auth/",
+        "BugReporting": f"{base}/bugreporting/", "Cards": f"{base}/cards/",
+        "CDN": f"{base}/cdn/", "Chat": f"{base}/chat/", "Clubs": f"{base}/clubs/",
+        "CMS": "https://cms.rec.net", "Commerce": f"{base}/commerce/",
+        "Data": f"{base}/data/", "DataCollection": f"{base}/datacollection/",
+        "Discovery": f"{base}/discovery/", "Econ": f"{base}/econ/",
+        "GameLogs": f"{base}/gamelogs/", "Geo": f"{base}/geo/",
+        "Images": f"{base}/img/", "Leaderboard": f"{base}/leaderboard/",
+        "Link": f"{base}/link/", "Lists": f"{base}/lists/",
+        "Matchmaking": f"{base}/match/", "Moderation": f"{base}/moderation/",
+        "Notifications": f"{base}/notify/", "PlatformNotifications": f"{base}/platformnotifications/",
+        "PlayerSettings": f"{base}/playersettings/", "RoomComments": f"{base}/roomcomments/",
+        "Rooms": f"{base}/roomserver/", "Storage": f"{base}/storage/",
+        "Strings": f"{base}/strings/", "StringsCDN": f"{base}/strings/",
+        "Studio": f"{base}/studio/", "Thorn": f"{base}/thorn/",
+        "Videos": f"{base}/videos/", "WWW": "https://OldRecRoom.com/"
+    }
+    return jsonify(services)
 
 
 @app.route("/health", methods=["GET"])
@@ -156,9 +175,36 @@ def health():
 
 @app.route("/api/versioncheck/v4", methods=["GET"])
 def versioncheck():
-    if request.args.get("v") is None:
-        return jsonify({"Message": "The request is invalid."}), 400
+    # The legacy 2023 client expects a JSON version-status object even when
+    # the optional version query parameter is absent.
     return jsonify({"VersionStatus": 0, "UpdateNotificationStage": 0})
+
+
+@app.route("/auth/eac/challenge", methods=["GET"])
+def eac_challenge():
+    return jsonify("52e30238-3e90-4025-a7a9-d6cdd66002a1")
+
+
+@app.route("/api/PlayerReporting/v1/deviceId", methods=["POST"])
+def player_reporting_device_id():
+    return jsonify([])
+
+
+@app.route("/api/config/v1/amplitude", methods=["GET"])
+def amplitude_config():
+    return jsonify({
+        "AmplitudeKey": "",
+        "UseRudderStack": False,
+        "RudderStackKey": "",
+        "UseStatSig": False,
+        "StatSigKey": "",
+        "StatSigEnvironment": 0
+    })
+
+
+@app.route("/auth/cachedlogin/forplatformids", methods=["POST"])
+def cached_login_bulk():
+    return jsonify([])
 
 
 @app.route("/api/config/v2", methods=["GET"])
@@ -220,11 +266,15 @@ def connect_token():
     data = request.form.to_dict() if request.form else (request.get_json(silent=True) or {})
     grant = data.get("grant_type", "")
     if grant == "create_account":
-        result = create_account()
-        if isinstance(result, tuple):
-            return result
-        if result.status_code >= 400:
-            return result
+        created = create_account()
+        if isinstance(created, tuple):
+            created_response, created_status = created
+            if created_status >= 400:
+                return created_response, created_status
+        else:
+            created_response = created
+            if created_response.status_code >= 400:
+                return created_response
         try:
             platform_id = int(data.get("platform_id", data.get("platformId")))
         except (TypeError, ValueError):
