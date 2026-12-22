@@ -1,0 +1,31 @@
+CREATE TABLE IF NOT EXISTS players (
+  accountId INTEGER PRIMARY KEY AUTOINCREMENT,
+  platformId INTEGER NOT NULL UNIQUE,
+  deviceId TEXT NOT NULL DEFAULT '',
+  username TEXT NOT NULL,
+  displayName TEXT NOT NULL,
+  Level INTEGER NOT NULL DEFAULT 1,
+  XP INTEGER NOT NULL DEFAULT 0,
+  bannerImage TEXT,
+  personalPronouns INTEGER NOT NULL DEFAULT 0,
+  identityFlags INTEGER NOT NULL DEFAULT 0,
+  createdAt TEXT NOT NULL,
+  isDeveloper INTEGER NOT NULL DEFAULT 0,
+  password TEXT,
+  isJunior INTEGER NOT NULL DEFAULT 0,
+  bio TEXT,
+  platforms INTEGER NOT NULL DEFAULT 1,
+  profileImage TEXT NOT NULL DEFAULT 'DefaultProfileImage',
+  lastLoginTime TEXT,
+  Authorization TEXT NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS heartbeats (
+  playerId INTEGER PRIMARY KEY REFERENCES players(accountId) ON DELETE CASCADE,
+  statusVisibility INTEGER NOT NULL DEFAULT 3,
+  platform INTEGER NOT NULL DEFAULT -1,
+  deviceClass INTEGER NOT NULL DEFAULT 0,
+  roomInstance TEXT,
+  appVersion INTEGER NOT NULL DEFAULT 2023,
+  lastOnline TEXT NOT NULL
+);

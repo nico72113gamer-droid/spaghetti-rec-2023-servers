@@ -3,6 +3,7 @@ import socket
 import datetime
 import random
 import string
+import os
 
 def getVersion():
     return 0.1
@@ -11,8 +12,8 @@ def getName():
     return "VisualRec 2021 Live"
 
 
-# DO NOT SHOW THIS
-discordWenhook = "https://discord.com/api/webhooks/1257791482396541000/TdteJya2usgIsXt-TzwyuUOkbXSGhKAunta8xNkz7Lu97Q4NV3_UGljqNJqcpraOD28H"
+# Configure secrets through environment variables; never commit webhook credentials.
+discordWenhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
 
 def clearScreen():
     subprocess.run("cls", shell=True)
@@ -40,10 +41,10 @@ def webUrl():
     return "https://visualrec.github.io/2021-data/"
 
 def URL():
-    return "ghrtjl6g-27614.use.devtunnels.ms"
+    return "spaghrec2023.nico72113gamer.workers.dev"
 
 def DataURL():
-    return "ghrtjl6g-9873.use.devtunnels.ms"
+    return "spaghrec2023.nico72113gamer.workers.dev"
 
 def randomString(length=30):
   string1 = ''
