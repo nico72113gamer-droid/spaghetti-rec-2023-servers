@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "deploy": "uv run pywrangler deploy",
+    "dev": "uv run pywrangler dev",
+    "db:migrate:remote": "wrangler d1 migrations apply spaghetti-rec-2023 --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
