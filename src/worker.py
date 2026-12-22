@@ -59,10 +59,11 @@ def read_token():
     if not hmac.compare_digest(expected, parts[2]):
         abort(401)
     try:
+        header_payload = json.loads(base64.urlsafe_b64decode(parts[0] + "=" * (-len(parts[0]) % 4)))
         payload = json.loads(base64.urlsafe_b64decode(parts[1] + "=" * (-len(parts[1]) % 4)))
     except Exception:
         abort(401)
-    if payload.get("alg") == "none" or int(payload.get("exp", 0)) <= int(time.time()):
+    if header_payload.get("alg") != "HS256" or int(payload.get("exp", 0)) <= int(time.time()):
         abort(401)
     return payload
 
@@ -109,7 +110,8 @@ def cors(response):
 
 @app.route("/", methods=["GET"])
 def index():
-    return Response(run_sync(env().ASSETS.fetch("https://assets.local/index.html")).text(), mimetype="text/html")
+    asset = run_sync(env().ASSETS.fetch("https://assets.local/index.html"))
+    return Response(run_sync(asset.text()), mimetype="text/html")
 
 
 @app.route("/health", methods=["GET"])
@@ -186,7 +188,19 @@ def connect_token():
         result = create_account()
         if isinstance(result, tuple):
             return result
-        return result
+        if result.status_code >= 400:
+            return result
+        try:
+            platform_id = int(data.get("platform_id", data.get("platformId")))
+        except (TypeError, ValueError):
+            return jsonify({"error": "invalid_request", "error_description": "platform_id is required"}), 400
+        player = run_sync(db().prepare(
+            "SELECT accountId, platformId, username, displayName, Level, XP, isDeveloper, bio, Authorization FROM players WHERE platformId = ?"
+        ).bind(platform_id).first())
+        if not player:
+            return jsonify({"error": "server_error", "error_description": "Account creation did not return an account"}), 500
+        token = issue_player_token(player)
+        return jsonify({"access_token": token, "refresh_token": token, "token_type": "Bearer", "expires_in": 86400, "error": "", "error_description": "", "key": ""})
     if grant not in ("cached_login", "web_login"):
         return jsonify({"error": "unsupported_grant_type", "error_description": "Unsupported grant_type"}), 400
     try:
