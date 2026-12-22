@@ -1,21 +1,36 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Spaghetti Rec 2023 Server</title>
-  <style>
-    body{font:16px system-ui,sans-serif;max-width:850px;margin:48px auto;padding:0 20px;background:#10151f;color:#edf2f7}
-    h1{color:#fff}a{color:#75c7ff}code{background:#202a39;padding:3px 6px;border-radius:5px}
-    .panel{background:#1a2331;border:1px solid #334155;border-radius:12px;padding:18px;margin:16px 0}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spaghetti Rec 2023 API</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{font:16px system-ui,sans-serif;max-width:980px;margin:40px auto;padding:0 20px;background:#10151f;color:#edf2f7}
+h1{font-size:2rem;margin-bottom:8px}p{color:#aab7c8}.panel{background:#1a2331;border:1px solid #334155;border-radius:12px;padding:18px;margin:16px 0}
+a{color:#75c7ff;text-decoration:none}a:hover{text-decoration:underline}.routes{display:grid;grid-template-columns:1fr;gap:10px}
+.route{display:flex;gap:12px;align-items:center;padding:12px;background:#131c29;border-radius:8px}
+.method{font:700 12px ui-monospace,monospace;min-width:52px;color:#8de1b4}.path{font:14px ui-monospace,monospace;overflow-wrap:anywhere}
+small{color:#9aaabd}.top{display:flex;gap:12px;flex-wrap:wrap}
+</style>
 </head>
 <body>
-  <h1>Spaghetti Rec 2023</h1>
-  <p>Cloudflare API gateway and account service.</p>
-  <div class="panel"><strong>Health:</strong> <a href="/health">/health</a></div>
-  <div class="panel"><strong>Version check:</strong> <a href="/api/versioncheck/v4?v=20211022">/api/versioncheck/v4</a></div>
-  <div class="panel"><strong>Game configuration:</strong> <a href="/api/config/v2">/api/config/v2</a></div>
-  <div class="panel"><strong>Matchmaking / Photon diagnostics:</strong> <a href="/match/config">/match/config</a></div>
-</body>
-</html>
+<h1>Spaghetti Rec 2023 API</h1><p>Built-in API service and project dashboard. The website and API are deployed together.</p>
+<div class="top">
+<div class="panel"><strong>Health</strong><br><a href="/health">/health</a></div>
+<div class="panel"><strong>API documentation</strong><br><a href="/api">/api</a></div>
+<div class="panel"><strong>Route catalog</strong><br><a href="/api/routes">/api/routes</a></div>
+<div class="panel"><strong>Photon diagnostics</strong><br><a href="/match/config">/match/config</a></div>
+</div>
+<section class="panel"><h2>Included API endpoints</h2><div id="routes" class="routes">Loading API routes…</div></section>
+<script>
+fetch('/api/routes').then(r=>r.json()).then(data=>{
+ const root=document.getElementById('routes');root.textContent='';
+ for(const route of data.routes){
+  const item=document.createElement('div');item.className='route';
+  const method=document.createElement('span');method.className='method';method.textContent=route.method;
+  const path=document.createElement('span');path.className='path';path.textContent=route.path;
+  const desc=document.createElement('small');desc.textContent=route.description;
+  item.append(method,path,desc);root.append(item);
+ }
+}).catch(()=>{document.getElementById('routes').textContent='API route list is temporarily unavailable.'});
+</script>
+</body></html>
